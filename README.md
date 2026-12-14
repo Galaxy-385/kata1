@@ -1,23 +1,75 @@
-This kata focuses on becoming familiar with IntelliJ IDEA and the basic workflow involving Java, Git, and GitHub.
+# Kata 1
 
-The project is a small Java program that uses a `Student` class. This class has the attributes `name` and `age`, a constructor, the methods `getName()` and `getAge()`, and the `isAdult()` method, which checks whether the student is an adult.
+## Description
 
-The main program creates a `Student` object, uses its methods, and displays the results in the console.
+This project is part of a series of programming exercises focused on practising Java development, using IntelliJ IDEA, and becoming familiar with Git and GitHub.
 
-The project uses Java, Maven, and IntelliJ IDEA, and the package is `software.ulpgc`.
+The kata consists of creating a simple Java application with two classes: `Student` and `Main`.
 
-To run the project, the `Main` class can be executed directly from IntelliJ IDEA.
+The `Student` class represents a student and stores two attributes: `name` and `age`. It provides methods to retrieve these values and to check whether the student is an adult.
 
-During the kata, Git was used with the `master` and `develop` branches. Development takes place in `develop`, and the changes are then merged into `master` to publish the final version on GitHub.
+The `Main` class creates a `Student` object, calls its methods, and displays the results in the console.
 
-The kata was repeated three times to practise the same workflow. In each iteration, the micro-project was recreated while maintaining the same scope.
+## Technologies
 
-The IntelliJ IDEA debugger was also used by setting breakpoints in the `Student` constructor and the `isAdult()` method. These breakpoints allow execution to be paused and the values available at that point to be inspected.
+- Java 27
+- Maven
+- IntelliJ IDEA
+- Git
+- GitHub
 
-Additionally, the project was refactored using IntelliJ IDEA's built-in tools, and several keyboard shortcuts were used to improve the workflow.
+## Project Structure
 
-The repository is public, and the project has been tested by cloning it into a different folder and verifying that it runs correctly.
+```text
+kata1/
+├── src/
+│   └── main/
+│       └── java/
+│           └── software/
+│               └── ulpgc/
+│                   ├── Main.java
+│                   └── Student.java
+├── .gitignore
+└── pom.xml
+```
 
-**Explanatory video:**
+## Development Workflow
 
-https://youtu.be/ngvuqA9g240
+The exercise was repeated three times to practise the development workflow and reinforce the concepts introduced in the kata.
+
+Git was used to manage the project history and organise development through two branches:
+
+- `master`: contains the main version of the project.
+- `develop`: used for development before merging the changes into `master`.
+
+The project was also published on GitHub and tested by cloning the repository into another directory.
+
+## Debugging
+
+IntelliJ IDEA's debugger was used to understand the program's execution.
+
+Breakpoints were placed in the `Student` constructor and the `isAdult()` method to inspect the execution flow and check how the object's attributes were used.
+
+## Refactoring
+
+IntelliJ IDEA's refactoring tools and keyboard shortcuts were practised to become more familiar with the IDE and improve the development workflow.
+
+## Execution
+
+To run the application:
+
+1. Clone or download the repository.
+2. Open the project in IntelliJ IDEA.
+3. Load the Maven project.
+4. Open `Main.java`.
+5. Run the `main` method.
+
+The application creates a student and prints the following information to the console:
+
+- Student's age.
+- Student's name.
+- Whether the student is an adult.
+
+## Explanatory Video
+
+[Watch the explanatory video](https://youtu.be/ngvuqA9g240)
