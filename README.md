@@ -20,4 +20,4 @@ The repository is public, and the project has been tested by cloning it into a d
 
 **Explanatory video:**
 
-[VIDEO LINK]
+https://youtu.be/ngvuqA9g240
